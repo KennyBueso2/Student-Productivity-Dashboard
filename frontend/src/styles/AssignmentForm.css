@@ -1,0 +1,92 @@
+
+.assignment-form {
+    width: 100%;
+    max-width: 700px;
+    padding: 28px;
+    border: 1px solid #e2e8f0;
+    border-radius: 18px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.045);
+    transition: box-shadow 0.2s ease;
+}
+
+.assignment-form h2 {
+    margin: 0 0 24px;
+    font-size: 22px;
+    font-weight: 750;
+    letter-spacing: -0.025em;
+    color: #0f172a;
+}
+
+.assignment-form div {
+    margin-bottom: 20px;
+}
+
+.assignment-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 650;
+    color: #334155;
+}
+
+.assignment-form input,
+.assignment-form textarea,
+.assignment-form select {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    background: #ffffff;
+    color: #0f172a;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.2s ease;
+}
+
+.assignment-form input::placeholder,
+.assignment-form textarea::placeholder {
+    color: #94a3b8;
+}
+
+.assignment-form input:focus,
+.assignment-form textarea:focus,
+.assignment-form select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.assignment-form textarea {
+    min-height: 120px;
+    resize: vertical;
+    line-height: 1.6;
+}
+
+.assignment-form select {
+    cursor: pointer;
+}
+
+.assignment-form button {
+    margin-top: 4px;
+}
+
+@media (max-width: 600px) {
+    .assignment-form {
+        padding: 20px;
+        border-radius: 14px;
+    }
+
+    .assignment-form h2 {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .assignment-form div {
+        margin-bottom: 17px;
+    }
+}

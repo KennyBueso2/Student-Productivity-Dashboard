@@ -1,0 +1,56 @@
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    width: 100%;
+    min-height: 76px;
+    padding: 16px 32px;
+    background: #172554;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+    position: relative;
+    z-index: 10;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 23px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.3;
+    color: #ffffff;
+}
+
+.header a {
+    color: #dbeafe;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.header a:hover {
+    color: #ffffff;
+}
+
+@media (max-width: 700px) {
+    .header {
+        min-height: 68px;
+        padding: 14px 20px;
+    }
+
+    .header h1 {
+        font-size: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .header {
+        padding: 12px 16px;
+    }
+
+    .header h1 {
+        font-size: 18px;
+    }
+}

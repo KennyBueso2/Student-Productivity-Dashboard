@@ -1,0 +1,171 @@
+.upcoming-assignment {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 24px;
+
+    width: 100%;
+}
+
+.assignment-info {
+    min-width: 0;
+}
+
+.assignment-info h3 {
+    margin: 0 0 7px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    color: #0f172a;
+}
+
+
+.assignment-course {
+    margin: 0;
+
+    font-size: 14px;
+
+    color: #64748b;
+}
+
+.assignment-deadline {
+    flex-shrink: 0;
+
+    padding: 8px 12px;
+
+    border-radius: 999px;
+
+    background: #f1f5f9;
+
+    font-size: 13px;
+
+        font-weight: 700;
+
+    color: #334155;
+
+    white-space: nowrap;
+}
+
+
+.empty-assignments {
+    margin: 0;
+
+    color: #64748b;
+}
+
+.upcoming-assignments h2 {
+    margin: 0;
+
+    font-size: 22px;
+    color: #0f172a;
+}
+
+.upcoming-assignment-list {
+    display: grid;
+
+    gap: 14px;
+
+    margin-top: 18px;
+}
+
+.upcoming-assignment {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 24px;
+}
+
+.upcoming-assignment h3 {
+    margin: 0 0 6px;
+
+    font-size: 16px;
+    color: #0f172a;
+}
+
+.upcoming-assignment p {
+    margin: 0;
+
+    font-size: 14px;
+
+    color: #64748b;
+}
+
+.upcoming-assignment-deadline {
+    flex-shrink: 0;
+
+    padding: 7px 11px;
+
+    border-radius: 999px;
+
+    background: #f1f5f9;
+
+    font-size: 13px !important;
+    font-weight: 700;
+
+    color: #334155 !important;
+}
+
+.section-header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+}
+
+.section-label{
+    margin: 0 0 5px;
+    font-size: 11px;
+
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    color: #64748b;
+}
+
+.section-header h2{
+    margin: 0;
+    font-size: 22px;
+    font-weight: 700;
+
+    color: #0f172a;
+}
+
+.assignment-count {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    min-width: 34px;
+    height: 34px;
+
+    padding: 0 10px;
+
+    border-radius: 999px;
+
+    background: #f1f5f9;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    color: #334155;
+}
+
+
+@media (max-width: 600px) {
+
+    .upcoming-assignment {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 14px;
+    }
+
+    .assignment-deadline {
+        align-self: flex-start;
+    }
+}

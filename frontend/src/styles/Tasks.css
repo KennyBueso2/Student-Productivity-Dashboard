@@ -1,0 +1,91 @@
+
+.tasks-page {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 70vh;
+    margin: 0 auto;
+    padding: 42px 32px 64px;
+    color: #0f172a;
+}
+
+.tasks-page h1 {
+    margin: 0 0 30px;
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+    color: #0f172a;
+}
+
+.tasks-page > p {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 24px 0;
+    padding: 18px 22px;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    background: #ffffff;
+    color: #64748b;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.035);
+}
+
+.tasks-page > p:first-of-type {
+    margin-top: 28px;
+}
+
+.tasks-page > p:last-child {
+    margin-bottom: 0;
+}
+
+.tasks-page > p:only-child {
+    justify-content: center;
+    min-height: 110px;
+    text-align: center;
+}
+
+@media (min-width: 1000px) {
+    .tasks-page {
+        padding-top: 50px;
+    }
+
+    .tasks-page h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 800px) {
+    .tasks-page {
+        padding: 32px 24px 48px;
+    }
+
+    .tasks-page h1 {
+        font-size: 30px;
+        margin-bottom: 26px;
+    }
+}
+
+@media (max-width: 500px) {
+    .tasks-page {
+        padding: 26px 16px 40px;
+    }
+
+    .tasks-page h1 {
+        font-size: 27px;
+        margin-bottom: 22px;
+    }
+
+    .tasks-page > p {
+        padding: 15px 16px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tasks-page * {
+        scroll-behavior: auto;
+    }
+}
